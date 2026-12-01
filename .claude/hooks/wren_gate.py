@@ -111,7 +111,8 @@ def refusal(facts: dict) -> str:
             f"{' and '.join(what)}, and no `wren` agent run has finished since. Before Claude finishes, "
             f"run the `wren` agent on what was made: use it the way "
             f"Garrett would on a lazy day -- no docs, the obvious button -- and report where it "
-            f"got stuck (render_page.py gives him a look at a page). Wren reports; he never "
+            f"got stuck (render_page.py gives him a look at a page), and try each line of the card's "
+            f"`doneWhen` list from the board. Wren reports; he never "
             f"fixes. Then ONE `wince` pass grades the work and Wren's report. If nothing made can "
             f"be used (lore, a note), say \"nothing for Wren to try: <why>\" in one line instead.")
 

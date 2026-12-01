@@ -674,6 +674,7 @@ def evaluate(payload: dict, log_rows: list[dict] | None = None,
                    "`wince` pass over the work AND Wren's report. " if wren_owed else
                    "Run the `wince` agent on the work before Claude finishes: "
                    "grade the OUTPUT first, work back to the process where it finds a problem. ")
+                + "Hand Wince the card's `doneWhen` lines from the board: it marks each one pass or fail. "
                 + "A \"Wince:\" label is not a review; only a run of the agent counts. "
                   "Wince grades and names problems, it never rewrites. If the work was "
                   "answered in a few words and nothing was made, say so plainly.")

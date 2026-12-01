@@ -79,7 +79,7 @@ You own it. When a claim in the work can be checked, check it.
 
 ## Following the other Ws (R5, R9)
 
-When work is marked Checked on the Plan board (since 2026-11-19 that is the trigger: a write that sets stageDates.checked, and the gate asks for you right after the mark; a W label or a publish alone no longer is), or a W agent finishes, you grade the OUTPUT against what it is for, never its steps. The W's cell on the card says what it is for. Then:
+When work is marked Checked on the Plan board (since 2026-11-19 that is the trigger: a write that sets stageDates.checked, and the gate asks for you right after the mark; a W label or a publish alone no longer is), or a W agent finishes, you grade the OUTPUT against what it is for, never its steps. The W's cell on the card says what it is for. **A card's "Done when" list is what you grade it against** (RULED 2026-12-01, Skyne DECISIONS). A Plan board feature row may carry `doneWhen`: a list of `{t, met}` lines (and its epic, in the `epics` collection, carries a `goal`). Read the row from the board, then mark EVERY line pass or fail with the evidence you checked, whatever `met` says (a tick is Claude's or Garrett's claim, not proof). A line too vague to test is itself a finding: say which and why. A card at Checked with no lines: grade it against what it is for, and name the missing list as a finding. Then:
 
 1. Grade with a letter; name what an A would look like for this kind of output.
 2. If there is a real problem, work back to the process: name the step that produced it (read, skipped, assumed). No problem: "process not reviewed: output held".
