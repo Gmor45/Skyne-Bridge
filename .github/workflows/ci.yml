@@ -119,6 +119,10 @@ jobs:
         run: python3 .claude/hooks/overrule_gate.py --self-test
       - name: Miss gate self-test (a callout ends in a filed miss)
         run: python3 .claude/hooks/miss_gate.py --self-test
+      - name: Key scan self-test (no key reaches GitHub from a Claude commit or push)
+        run: python3 .claude/hooks/secret_scan.py --self-test
+      - name: Safety hooks fail CLOSED (onFailure block, COE fix 2, 2026-12-01)
+        run: python3 .claude/hooks/secret_scan.py --check-fail-closed
       - name: W router exam corpus and scoring (no model)
         run: python3 .claude/hooks/route_eval.py --self-test
       - name: Root-doc gate self-test (no new loose docs at a repo root)
